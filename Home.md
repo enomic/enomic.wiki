@@ -11,3 +11,5 @@ Once people know who you are they can shut you down immediately. That's not much
 
 2. **The villain should appear to be a hero**.
 Just like Lex Luthor, the world should think you're a hero. Otherwise you've got no powers, you're no different from the bystanders who get killed as collateral damage. At least in the current world, you're either a hero or a zero. Just keep your villainy under wraps (see point 1).
+
+3. **Break the game in subtle ways**. This could be by taking away checkin abilities from heros in a [seemingly innocent checkin](https://github.com/enomic/enomic/issues/17). Or you could expose security vulnerabilities on the site itself. Whatever you do, your checkin should seem innocent to let you claim "Gee guys, sorry, it was an accident. Please let me stay a hero." (again, see point 1)  
