@@ -1,5 +1,8 @@
 Welcome to the enomic wiki!
 
+# The Heroes
+This is covered fairly decently in the readme. Basically, do good stuff, set goals for the community, help achieve community goals, and stop the Villains from doing evil stuff (without killing them. cuz you know, we're the good guys)
+
 # The Villains 
 Every hero needs a villain. But what makes a good villain? What's evil enough to keep the villain chuckling deep into the night?  Here are some tips:
 
